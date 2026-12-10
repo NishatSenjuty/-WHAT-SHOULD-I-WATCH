@@ -1,0 +1,10 @@
+<Project>
+  <PropertyGroup>
+    <!-- .NET 8 per the project spec (Jerry chose this on 2026-12-10). -->
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+</Project>
